@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables (Sensitive data!)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Binaries
+yt-dlp.exe
+yt-dlp
+
+# Debug files
+debug_*.js
+download_ytdlp.js
+
+# OS specific
+.DS_Store
+Thumbs.db
